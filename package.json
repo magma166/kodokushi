@@ -1,0 +1,25 @@
+{
+  "name": "kodokushi-store",
+  "version": "1.0.0",
+  "description": "Internet shop for Kodokushi protective clothing diploma project.",
+  "type": "module",
+  "scripts": {
+    "dev": "node scripts/dev.js",
+    "client": "vite --host 127.0.0.1",
+    "server": "node server/index.js",
+    "build": "vite build",
+    "start": "node server/index.js"
+  },
+  "dependencies": {
+    "@vitejs/plugin-react": "^5.0.0",
+    "bcryptjs": "^3.0.3",
+    "cors": "^2.8.5",
+    "dotenv": "^17.4.2",
+    "express": "^5.1.0",
+    "jsonwebtoken": "^9.0.3",
+    "mongoose": "^9.6.2",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "vite": "^7.0.0"
+  }
+}
